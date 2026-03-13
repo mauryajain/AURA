@@ -1,0 +1,105 @@
+/* ============================================
+   AURA Design Tokens — Sensory-Safe Palette
+   ============================================ */
+
+:root {
+  /* ---- Color Palette ---- */
+  --color-bg:             #F4F0FA;       /* soft lavender-white */
+  --color-bg-alt:         #EDE7F6;       /* slightly deeper lavender */
+  --color-surface:        #FFFFFF;
+  --color-surface-soft:   #FAF8FF;
+
+  --color-lavender:       #C5B3E6;
+  --color-lavender-deep:  #9B7FCC;
+  --color-mint:           #A8E6CF;
+  --color-mint-deep:      #6DBFA0;
+  --color-peach:          #FFD3B6;
+  --color-peach-deep:     #F4A97B;
+  --color-sky:            #A7D8F0;
+  --color-sky-deep:       #6FB8DA;
+  --color-rose:           #F2B5D4;
+  --color-rose-deep:      #D98DB5;
+
+  --color-text:           #3D3557;
+  --color-text-light:     #6B6188;
+  --color-text-muted:     #9E96B0;
+
+  --color-success:        #7ECBA1;
+  --color-success-glow:   rgba(126, 203, 161, 0.35);
+  --color-wrong:          #F0A8A8;
+
+  --color-overlay:        rgba(60, 50, 80, 0.45);
+
+  /* ---- Calm Mode overrides (applied via body.calm) ---- */
+  --calm-bg:              #E8E4F0;
+  --calm-surface:         #F0ECF5;
+  --calm-text:            #5A5270;
+  --calm-brightness:      0.88;
+  --calm-saturation:      0.7;
+
+  /* ---- Typography ---- */
+  --font-family:          'Nunito', system-ui, -apple-system, sans-serif;
+  --font-size-xs:         0.75rem;     /* 12px */
+  --font-size-sm:         0.875rem;    /* 14px */
+  --font-size-base:       1rem;        /* 16px */
+  --font-size-md:         1.25rem;     /* 20px */
+  --font-size-lg:         1.5rem;      /* 24px */
+  --font-size-xl:         2rem;        /* 32px */
+  --font-size-2xl:        2.75rem;     /* 44px */
+  --font-size-3xl:        3.5rem;      /* 56px */
+  --font-size-hero:       5rem;        /* 80px */
+  --font-weight-normal:   400;
+  --font-weight-semi:     600;
+  --font-weight-bold:     700;
+  --font-weight-extra:    800;
+
+  /* ---- Spacing ---- */
+  --space-xs:   0.25rem;
+  --space-sm:   0.5rem;
+  --space-md:   1rem;
+  --space-lg:   1.5rem;
+  --space-xl:   2rem;
+  --space-2xl:  3rem;
+  --space-3xl:  4rem;
+
+  /* ---- Touch targets ---- */
+  --touch-min:  64px;
+  --touch-lg:   80px;
+  --touch-xl:   100px;
+
+  /* ---- Borders / Radii ---- */
+  --radius-sm:  8px;
+  --radius-md:  16px;
+  --radius-lg:  24px;
+  --radius-xl:  32px;
+  --radius-full: 9999px;
+
+  /* ---- Shadows ---- */
+  --shadow-soft:   0 4px 20px rgba(60, 50, 80, 0.08);
+  --shadow-medium: 0 8px 30px rgba(60, 50, 80, 0.12);
+  --shadow-glow:   0 0 30px rgba(197, 179, 230, 0.4);
+
+  /* ---- Transitions (Slowed down for reduced cognitive load) ---- */
+  --transition-fast:   400ms ease-in-out;
+  --transition-base:   800ms ease-in-out;
+  --transition-slow:   1200ms ease-in-out;
+  --transition-calm:   1600ms ease-in-out;
+}
+
+/* Calm Mode Token Overrides */
+body.calm {
+  --color-bg:           var(--calm-bg);
+  --color-surface:      var(--calm-surface);
+  --color-text:         var(--calm-text);
+  filter: brightness(var(--calm-brightness)) saturate(var(--calm-saturation));
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast:  0ms;
+    --transition-base:  0ms;
+    --transition-slow:  0ms;
+    --transition-calm:  0ms;
+  }
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="description" content="AURA — Adaptive Understanding & Regulation Assistant for neurodivergent children. A calm, step-by-step visual routine and learning guide." />
+  <title>AURA — Calm Routine & Learning Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/tokens.css" />
+  <link rel="stylesheet" href="/src/styles/global.css" />
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Persistent Safe Screen Button (visible in child views) -->
+  <button id="safe-btn" class="safe-float-btn" aria-label="Go to calm safe screen" title="Safe space">
+    <span class="safe-float-icon">🛟</span>
+  </button>
+
+  <!-- Calm Mode Overlay -->
+  <div id="calm-overlay" class="calm-overlay hidden" aria-hidden="true">
+    <div class="calm-overlay-inner">
+      <div class="calm-breathing-circle"></div>
+      <p class="calm-message">It's okay. Take your time 💙</p>
+      <div class="calm-actions">
+        <button id="calm-continue" class="calm-btn calm-btn-continue">Continue</button>
+        <button id="calm-break" class="calm-btn calm-btn-break">Take a break</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
